@@ -7,7 +7,7 @@ try:
 except ImportError:
     from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-from langchain_community.embeddings import SentenceTransformerEmbeddings
+from langchain_community.embeddings import FastEmbedEmbeddings
 from langchain_community.vectorstores import Chroma
 
 def build_vector_store():
@@ -49,8 +49,8 @@ def build_vector_store():
     print(f"Split {len(documents)} documents into {len(chunks)} chunks.")
     
     # 4. Embedding Model
-    print("Loading embedding model...")
-    embeddings = SentenceTransformerEmbeddings(model_name="all-MiniLM-L6-v2")
+    print("Loading embedding model (FastEmbed)...")
+    embeddings = FastEmbedEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
     
     # 5. Vector Store (ChromaDB)
     persist_directory = "vector_store"

@@ -66,7 +66,14 @@ python src/embedding_pipeline.py
 ```
 *Note: This script uses `sentence-transformers/all-MiniLM-L6-v2` and requires a stable internet connection for the initial model download.*
 
-### 4. Exploratory Data Analysis
+### 4. RAG Pipeline (Task 3)
+Run the qualitative evaluation script to test the RAG agent:
+```bash
+python src/evaluation.py
+```
+*Note: This requires the `vector_store` to be populated and valid HuggingFace models (`flan-t5-small`, `all-MiniLM-L6-v2`) to be downloaded.*
+
+### 5. Exploratory Data Analysis
 View the EDA notebook:
 ```bash
 jupyter notebook notebooks/eda.ipynb
