@@ -59,7 +59,14 @@ Download and preprocess the complaint data:
 python src/data_preprocessing.py
 ```
 
-### 2. Exploratory Data Analysis
+### 3. Embedding Pipeline (Task 2)
+Run the embedding pipeline to chunk narratives and build the vector store:
+```bash
+python src/embedding_pipeline.py
+```
+*Note: This script uses `sentence-transformers/all-MiniLM-L6-v2` and requires a stable internet connection for the initial model download.*
+
+### 4. Exploratory Data Analysis
 View the EDA notebook:
 ```bash
 jupyter notebook notebooks/eda.ipynb

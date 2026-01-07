@@ -8,3 +8,5 @@ sentence-transformers
 ipykernel
 notebook
 gradio
+langchain
+langchain-community
