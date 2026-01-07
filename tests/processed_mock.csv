@@ -1,0 +1,4 @@
+Product,Consumer complaint narrative,Company,State,Date received,normalized_product,cleaned_narrative
+Credit card,I was charged a late fee.,Bank A,NY,2023-01-01,Credit card,i was charged a late fee.
+Personal loan,Interest rate is too high.,Bank B,CA,2023-01-02,Personal loan,interest rate is too high.
+Money transfers,Transfer never arrived.,Bank E,IL,2023-01-05,Money transfers,transfer never arrived.
