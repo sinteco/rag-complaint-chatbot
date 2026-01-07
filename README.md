@@ -73,7 +73,14 @@ python src/evaluation.py
 ```
 *Note: This requires the `vector_store` to be populated and valid HuggingFace models (`flan-t5-small`, `all-MiniLM-L6-v2`) to be downloaded.*
 
-### 5. Exploratory Data Analysis
+### 5. Chat Interface (Task 4)
+Launch the Gradio web interface:
+```bash
+python app.py
+```
+*Access the UI at `http://127.0.0.1:7860`. The app will auto-detect model availability and switch to mock mode if downloads fail.*
+
+### 6. Exploratory Data Analysis
 View the EDA notebook:
 ```bash
 jupyter notebook notebooks/eda.ipynb
